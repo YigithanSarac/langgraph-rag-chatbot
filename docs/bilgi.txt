@@ -1,0 +1,3 @@
+BookMagnify, kitap okuma alışkanlığı geliştirmek isteyen kullanıcılar için tasarlanmış bir uygulamadır.
+Kullanıcılar kitaplarını kaydedebilir, okuma ilerlemesini takip edebilir ve kitaplar hakkında kısa notlar alabilir.
+Uygulamanın amacı kullanıcıya sade ve düzenli bir okuma takip deneyimi sunmaktır.

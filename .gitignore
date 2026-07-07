@@ -1,0 +1,26 @@
+index.cjs
+index.js
+index.d.ts
+node_modules
+dist
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+.turbo
+**/.turbo
+**/.eslintcache
+
+.env
+.ipynb_checkpoints
+
+# Local documents for demos
+docs/*.pdf
+docs/*.docx
+
+
+# LangGraph API
+.langgraph_api
