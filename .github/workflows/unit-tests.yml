@@ -26,19 +26,21 @@ jobs:
         node-version: [20.x, 22.x]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
       - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-          cache: "yarn"
+          cache: "npm"
       - name: Install dependencies
-        run: yarn install --immutable
+        run: npm ci
       - name: Build project
-        run: yarn build
+        run: npm run build
 
       - name: Lint project
-        run: yarn lint:all
+        run: |
+          npm run lint
+          npm run lint:langgraph-json
 
       - name: Check README spelling
         uses: codespell-project/actions-codespell@8f01853be192eb0f849a5c7d721450e7a467c579 # v2.2
@@ -53,4 +55,4 @@ jobs:
           path: src/
 
       - name: Run tests
-        run: yarn test
+        run: npm test
