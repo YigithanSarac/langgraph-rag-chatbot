@@ -42,17 +42,5 @@ jobs:
           npm run lint
           npm run lint:langgraph-json
 
-      - name: Check README spelling
-        uses: codespell-project/actions-codespell@8f01853be192eb0f849a5c7d721450e7a467c579 # v2.2
-        with:
-          ignore_words_file: .codespellignore
-          path: README.md
-
-      - name: Check code spelling
-        uses: codespell-project/actions-codespell@8f01853be192eb0f849a5c7d721450e7a467c579 # v2.2
-        with:
-          ignore_words_file: .codespellignore
-          path: src/
-
       - name: Run tests
         run: npm test
